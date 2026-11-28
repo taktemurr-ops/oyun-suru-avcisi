@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+      ref: e4fe0a4debf3ee25cc20d27bf518846457e58da4
   strateji_motoru:
     git:
       url: https://github.com/taktemurr-ops/strateji-motoru
-      ref: 0a047c8a91312058d9cdcaea0c5e8ce967558c14
+      ref: 0f55d46ce0ccf0cd9d4f43ff8278ad33d3fa1bf6
 
 dev_dependencies:
   flutter_test:
